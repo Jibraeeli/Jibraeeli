@@ -1,11 +1,11 @@
 <h1 align="center">Hey, I'm Jibraeel 👋</h1>
 
 <p align="center">
-  <b>Final-year BSc Computing student</b> · Working towards <b>ERP Business Systems</b>, <b>DevOps, AI</b> and <b>MLOps</b>
+  <b>Final-year BSc Computing student</b> · Working towards <b>DevOps</b>, <b>Platform Engineering</b>, <b>AI</b> and <b>MLOps</b>
 </p>
 
 <p align="center">
-  I configure Microsoft Dynamics 365 Business Central, provision cloud infrastructure with Terraform, and build AI into real products.
+  I build cloud infrastructure as code, automate CI/CD pipelines, and take AI and ML models from prototype to production.
   Comfortable working between technical teams and business users.
 </p>
 
