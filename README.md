@@ -17,8 +17,7 @@
 
 | Area | What I've done so far |
 | :-- | :-- |
-| **ERP Business Systems** | Hands-on Business Central setup: G/L, posting groups, master data, and purchase and sales documents posted through to the ledgers |
-| **DevOps** | A full ECS platform on AWS with Terraform, passwordless GitHub Actions deployments, signed images and automatic rollback, a Docker pipeline deploying to Azure, and DNS and email infrastructure for my own business |
+| **DevOps and Platform Engineering** | A full ECS platform on AWS with Terraform, passwordless GitHub Actions deployments, signed images and automatic rollback, a Docker pipeline deploying to Azure, and DNS and email infrastructure for my own business |
 | **AI and MLOps** | Built an AI quoting app, wrote a Distinction dissertation on deepfakes, then deployed a deepfake detector to AWS and published where it fails on public datasets |
 
 </div>
